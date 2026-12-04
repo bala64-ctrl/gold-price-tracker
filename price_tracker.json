@@ -155,6 +155,11 @@
             "timestamp": "2026-12-03 13:31:57",
             "price": 12021,
             "percent_change": 13.96
+        },
+        {
+            "timestamp": "2026-12-04 20:43:20",
+            "price": 12217,
+            "percent_change": 12.56
         }
     ]
 }
