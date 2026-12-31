@@ -290,6 +290,11 @@
             "timestamp": "2026-12-30 20:08:04",
             "price": 11701,
             "percent_change": 16.25
+        },
+        {
+            "timestamp": "2026-12-31 20:18:45",
+            "price": 11847,
+            "percent_change": 15.21
         }
     ]
 }
