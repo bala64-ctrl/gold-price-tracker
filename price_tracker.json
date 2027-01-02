@@ -300,6 +300,11 @@
             "timestamp": "2027-01-01 20:45:13",
             "price": 11815,
             "percent_change": 15.44
+        },
+        {
+            "timestamp": "2027-01-02 19:28:21",
+            "price": 11821,
+            "percent_change": 15.4
         }
     ]
 }
